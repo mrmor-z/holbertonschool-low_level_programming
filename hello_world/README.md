@@ -8,3 +8,4 @@ My first C project. It covers how gcc turns C code into a program, starting with
 - `3-name`: compiles a C file into a program named `cisfun`.
 - `4-puts.c`: prints a sentence using `puts`.
 - `5-printf.c`: prints a sentence using `printf`.
+- `6-size.c`: prints the size of different types.
