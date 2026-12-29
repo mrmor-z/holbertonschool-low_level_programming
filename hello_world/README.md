@@ -5,3 +5,4 @@ My first C project. It covers how gcc turns C code into a program, starting with
 - `0-preprocessor`: runs a C file through the preprocessor and saves the result in the file `c`.
 - `1-compiler`: compiles a C file into an object file (`.o`) without linking.
 - `2-assembler`: turns a C file into assembly code (`.s`).
+- `3-name`: compiles a C file into a program named `cisfun`.
