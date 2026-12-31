@@ -8,3 +8,4 @@
 - 6-print_numberz.c: prints the numbers from 0 to 9 using only putchar
 - 7-print_tebahpla.c: prints the lowercase alphabet in reverse
 - 8-print_base16.c: prints the numbers of base 16 in lowercase
+- 9-print_comb.c: prints all combinations of single-digit numbers
