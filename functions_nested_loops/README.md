@@ -7,3 +7,8 @@
 - 4-isalpha.c: checks if a character is a letter
 - 5-sign.c: prints the sign of a number
 - 6-abs.c: computes the absolute value of a number
+- 7-print_last_digit.c: prints the last digit of a number
+- 8-24_hours.c: prints every minute of the day, from 00:00 to 23:59
+- 9-times_table.c: prints the 9 times table
+- 10-add.c: adds two integers
+- 11-print_to_98.c: prints all the numbers from n to 98
