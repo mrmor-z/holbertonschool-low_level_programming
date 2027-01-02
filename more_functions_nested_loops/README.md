@@ -4,6 +4,7 @@
 - 1-isdigit.c: checks if a character is a digit
 - 2-mul.c: multiplies two integers
 - 3-print_numbers.c: prints the numbers from 0 to 9
+- 4-print_most_numbers.c: prints the numbers from 0 to 9, except 2 and 4
 - 5-more_numbers.c: prints the numbers from 0 to 14, 10 times
 - 6-print_line.c: draws a straight line
 - 7-print_diagonal.c: draws a diagonal line
