@@ -1,0 +1,12 @@
+# C - More functions, more nested loops
+- main.h: the prototypes of all the functions
+- 0-isupper.c: checks if a character is uppercase
+- 1-isdigit.c: checks if a character is a digit
+- 2-mul.c: multiplies two integers
+- 3-print_numbers.c: prints the numbers from 0 to 9
+- 5-more_numbers.c: prints the numbers from 0 to 14, 10 times
+- 6-print_line.c: draws a straight line
+- 7-print_diagonal.c: draws a diagonal line
+- 8-print_square.c: prints a square
+- 9-fizz_buzz.c: prints the numbers from 1 to 100, with Fizz, Buzz and FizzBuzz
+- 10-print_triangle.c: prints a triangle
